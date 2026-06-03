@@ -1,0 +1,18 @@
+{
+  "name": "douyin-live-product-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright monitor for a Douyin live product card in a competition sandbox.",
+  "type": "commonjs",
+  "scripts": {
+    "monitor": "node monitor-douyin-live.js",
+    "monitor:auto": "node monitor-douyin-live.js --auto-click-order",
+    "snatch": "node monitor-douyin-live.js --auto-click-order --stop-after-hit",
+    "snatch:cancel": "node monitor-douyin-live.js --pay-then-cancel --stop-after-hit",
+    "snatch:pay-hold": "node monitor-douyin-live.js --pay-and-hold",
+    "snatch:scheduled": "node scheduled-fast-snatch.js"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}

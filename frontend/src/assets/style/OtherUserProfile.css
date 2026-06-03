@@ -1,0 +1,167 @@
+/* 个人主页页面容器 */
+.user-profile-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: transparent; /* 改为透明背景，让底层背景图片显示出来 */
+  min-height: calc(100vh - 120px);
+  border-radius: 8px;
+  box-shadow: none; /* 移除阴影效果 */
+}
+
+/* 关注按钮样式 */
+.follow-btn, .message-btn {
+  padding: 8px 16px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.follow-btn.following {
+  background-color: #ccc !important;
+  color: #666 !important;
+}
+
+.follow-btn:hover, .message-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+/* 用户列表 */
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.user-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.user-item:hover {
+  background: #e9ecef;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.user-avatar-small {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-right: 15px;
+}
+
+.user-avatar-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.user-bio {
+  margin: 0 0 5px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.user-stats {
+  font-size: 12px;
+  color: #999;
+}
+
+.follow-btn-small {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.follow-btn-small.following {
+  background-color: #ccc !important;
+  color: #666 !important;
+}
+
+
+
+/* OtherUserProfile组件特定的文章列表样式 */
+.profile-content .tab-content .articles-list {
+  width: 100% !important;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .card-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .user-stats {
+    justify-content: center;
+  }
+  
+  .profile-tabs {
+    overflow-x: auto;
+  }
+  
+  .blog-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .user-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .user-avatar-small {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}
+
+.otherUser-name {
+  font-size: 15px;
+  color: #666;
+  font-weight: 500;
+}
+.otheruser-summary {
+  color: #7f8c8d;
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.9rem;
+  margin-left: 10px;
+  flex: 1;
+  min-width: 0;
+  line-height: 1.5em;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  max-height: 3em;
+}

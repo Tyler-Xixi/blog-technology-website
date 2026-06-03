@@ -1,0 +1,1 @@
+ALTER TABLE files ADD CONSTRAINT fk_files_category FOREIGN KEY (category_id) REFERENCES file_categories(id);
